@@ -1,6 +1,6 @@
-Welcome to the android- wiki!
-webview调用h5微信支付支付宝支付以及返回原生app：
- webview.setWebViewClient(new WebViewClient() {
+# Welcome to the android- wiki!
+# webview调用h5微信支付支付宝支付以及返回原生app：
+ ## webview.setWebViewClient(new WebViewClient() {
             @Override
             public boolean shouldOverrideUrlLoading(WebView webView, String url) {
                 if (url.startsWith("weixin://wap/pay?")) {
