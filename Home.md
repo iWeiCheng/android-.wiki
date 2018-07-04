@@ -24,7 +24,7 @@
                }
          }
     }
-// 调起支付宝并跳转到指定页面
+### // 调起支付宝并跳转到指定页面
       private void startAlipayActivity(String url) {
         Intent intent;
         try {
