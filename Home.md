@@ -1,5 +1,5 @@
 # Welcome to the android- wiki!
-## webview调用h5微信支付支付宝支付以及返回原生app：
+### webview调用h5微信支付支付宝支付以及返回原生app：
  ### webview.setWebViewClient(new WebViewClient() {
             @Override
             public boolean shouldOverrideUrlLoading(WebView webView, String url) {
@@ -23,8 +23,8 @@
                     startAlipayActivity(url);
                }
          }
-}
-###// 调起支付宝并跳转到指定页面
+    }
+### // 调起支付宝并跳转到指定页面
       private void startAlipayActivity(String url) {
         Intent intent;
         try {
